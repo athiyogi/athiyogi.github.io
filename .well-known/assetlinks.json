@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.athiyogi.twa",
+        "sha256_cert_fingerprints": ["3F:D3:33:5B:F1:5E:B2:0C:4A:4A:8E:23:C7:C4:F4:EA:B2:47:F2:32:11:B0:3A:AD:08:CD:F6:92:B7:74:52:32"]
+      }
+    }]
